@@ -27,13 +27,4 @@ A simple fullstack web application where users can **write, edit, delete, and vi
 - Axios for HTTP requests
 - Vite for faster development setup
 
----
-
-## 🚀 Getting Started
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/yourusername/minijournal.git
-cd minijournal
 
